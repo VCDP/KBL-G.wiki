@@ -5,7 +5,7 @@
 - Discrete Graphics: AMD Radeon RX Vega M GH Graphics [Pass through to VM]
 - OS: Ubuntu 18.04.1 LTS
 - Kernel: 4.19.0
-- QEMU: 2.11.1
+- Qemu: 2.11.1
 
 **Note**: Add following command in Qemu command line to pass through AMD PCI to VM:
 ```sh
