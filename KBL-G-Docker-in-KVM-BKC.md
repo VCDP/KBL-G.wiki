@@ -21,11 +21,6 @@ This document describes the best known configuration about enabling AMD GPU pass
 - AMD GPU Driver: amdgpu-pro-18.30-633530
 - Mesa: Mesa 18.1.0-rc4
 
-Run the following command to share display to docker.
-```sh
-$ xhost +
-```
-
 ## Docker
 - OS: Ubuntu 16.04.5
 - Mesa version: mesa-18.2.2
@@ -58,8 +53,11 @@ export VK_ICD_FILENAMES=/usr/local/share/vulkan/icd.d/radeon_icd.x86_64.json
 ```
 
 # Sanity Test
-**Note**: As display not supported by typical docker, it's needed to assign VM display to Docker.
-
+**Note**: As display not supported by typical docker, it's needed to share VM display to Docker. Run the following command on VM to share display to docker.
+```sh
+$ xhost +
+```
+Run below  test cases on docker instance:
 ## Test 1: Glxinfo
 ```sh
 $ glxinfo | grep opengl -i
