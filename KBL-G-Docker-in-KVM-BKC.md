@@ -1,6 +1,6 @@
 # Configuration
 ## HOST
-- CPU: Intel Corporation Xeon E3-1200 v6/7th Gen Core Processor Host Bridge/DRAM Registers [8086:5910]
+- CPU: Intel(R) Core(TM) i7-8809G CPU @ 3.10GHz
 - Intel GPU:  Intel Corporation Device [8086:591b]
 - AMD GPU: [Pass through to VM]
 - OS version: Ubuntu 18.04.1 LTS
