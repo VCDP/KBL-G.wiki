@@ -7,6 +7,7 @@ This document describes the best known configuration about enabling AMD GPU pass
 - Discrete Graphics: AMD Radeon RX Vega M GH Graphics [Pass through to VM]
 - OS: Ubuntu 18.04.1 LTS
 - Kernel: 4.19.0
+- Hypervisor: KVM
 - Qemu: 2.11.1
 
 **Note**: Add following command in Qemu command line to pass through AMD PCI to VM:
