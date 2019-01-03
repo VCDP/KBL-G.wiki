@@ -37,6 +37,27 @@ $ ll /dev/dri/
 crw-rw----  1 root video 226,   0 Dec 28 22:15 card0
 crw-rw----  1 root video 226, 128 Dec 28 22:15 renderD128
 ```
+Install Mesa in Docker:
+```sh
+sudo apt-get install -y mesa-utils
+sudo apt-get install -y mesa-utils-extra
+sudo apt-get install -y vulkan-utils
+sudo apt-get install -y pkg-config libxdamage-dev libx11-xcb-dev libxcb-glx0-dev \
+libxcb-dri2-0-dev libxcb-xfixes0-dev libxcb-dri3-dev libxcb-present-dev \
+libxshmfence-dev libxrandr-dev libexpat1-dev python-mako llvm-6.0-dev
+
+wget https://mesa.freedesktop.org/archive/mesa-18.2.2.tar.gz
+tar xvzf mesa-18.2.2.tar.gz
+cd mesa-18.2.2
+./configure --with-gallium-drivers=radeonsi --with-vulkan-drivers=radeon --with-llvm-prefix=/usr/lib/llvm-6.0/
+make -j8
+sudo make install
+
+export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+export LIBRARY_PATH=/usr/local/lib:$LIBRARY_PATH
+export VK_ICD_FILENAMES=/usr/local/share/vulkan/icd.d/radeon_icd.x86_64.json
+```
+
 # Sanity Test
 the tests: [since docker can’t support the display, we assigned the VM display host to Docker]
 
