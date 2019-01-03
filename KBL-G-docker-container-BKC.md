@@ -90,7 +90,7 @@ mkdir build && cd build
 cmake -DCMAKE_LIBRARY_PATH=/usr/local/lib/ -DCMAKE_INCLUDE_PATH=/usr/local/include ..
 make -j8
 ```
-###VK-GL-CTS wiki for run the test case:
+### VK-GL-CTS wiki for run the test case:
 ```
 - https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/openglcts/README.md
 - https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/README.md
