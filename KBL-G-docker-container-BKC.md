@@ -22,7 +22,7 @@ Add the following command in Qemu to pass through AMD PCI to VM:
 
 Run the following command to share display to docker.
 ```sh
-$ xhost+
+$ xhost +
 ```
 
 ## Docker
