@@ -24,9 +24,7 @@ libxshmfence-dev libxrandr-dev libexpat1-dev python-mako llvm-6.0-dev
 
 ## 2 Install Linux kernel-4.19
 
-**Note**: If you already have Linux kernel-4.19 installed on you PC, just skip this step.
-
-**Note**: Before starting the installation of Ubuntu 18.04 on KBL-G, you need set BIOS option "Intel" (Advanced→Performance→Graphic) to "disabled". Otherwise, there will be no display output after the OS installation is completed.
+**Note**: If you already have Linux kernel-4.19 installed on you PC, just skip this step. Before starting the installation of Ubuntu 18.04 on KBL-G, you need set BIOS option "Intel" (Advanced→Performance→Graphic) to "disabled". Otherwise, there will be no display output after the OS installation is completed.
 
 ### 2.1 Download i915 and amdgpu firmwares
 
