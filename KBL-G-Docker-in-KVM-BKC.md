@@ -1,3 +1,5 @@
+This document describes the best known configuration about enabling AMD GPU pass through function in docker inside KVM under Linux environment on KBL-G platforms.
+
 # Configuration
 ## HOST
 - CPU: Intel(R) Core(TM) i7-8809G CPU @ 3.10GHz
