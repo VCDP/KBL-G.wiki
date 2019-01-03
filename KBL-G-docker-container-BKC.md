@@ -28,7 +28,7 @@ $ xhost+
 - Mesa version: Mesa 18.1.0-rc4
 - OS: Ubuntu 16.04.5
 - AMD Vega Driver: amdgpu-pro-18.30-633530 [shared the VM's]
-- Mesa:
+- Mesa: mesa-18.2.2
 - AMD GPU: Advanced Micro Devices, Inc. [AMD/ATI] Device [1002:694c]
 - OpenGL renderer string: AMD VEGAM (DRM 3.27.0 AMD 18.30 , 4.19.0, LLVM 6.0.1)
 ```sh
