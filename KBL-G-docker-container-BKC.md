@@ -7,7 +7,7 @@
 - Kernel version: 4.19.0
 - QEMU emulator version 2.11.1(Debian 1:2.11+dfsg-1ubuntu7.9)
 
-Add the following command to pass through AMD PCI to VM:
+Add the following command in Qemu to pass through AMD PCI to VM:
 ```sh
 -vga none \
 -device vfio-pci,host=01:00.0,id=hostdev0,bus=pci.0,addr=0x06,x-vga=on \
