@@ -2,13 +2,12 @@
 ## HOST
 - CPU: Intel Corporation Xeon E3-1200 v6/7th Gen Core Processor Host Bridge/DRAM Registers [8086:5910]
 - Intel GPU:  Intel Corporation Device [8086:591b]
+- AMD GPU: [Pass through to VM]
 - OS version: Ubuntu 18.04.1 LTS
 - Kernel version: 4.19.0
 - QEMU emulator version 2.11.1(Debian 1:2.11+dfsg-1ubuntu7.9)
 
 In Host:
-```sh
-$ 
 
 ## VM
 - OS version: Ubuntu 16.04.4 LTS
@@ -16,8 +15,7 @@ $
 - Kernel version: 4.19.0
 - AMD Vega Driver: amdgpu-pro-18.30-633530
 
-In VM:
-```sh
+In VM run the following command to share display to docker.
 $ xhost+
 
 ## Docker
