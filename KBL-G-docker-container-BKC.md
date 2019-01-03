@@ -18,6 +18,7 @@ Add the following command in Qemu to pass through AMD PCI to VM:
 - AMD GPU: Advanced Micro Devices, Inc. [AMD/ATI] Vega [Radeon RX Vega M] [1002:694c]
 - Kernel version: 4.19.0
 - AMD Vega Driver: amdgpu-pro-18.30-633530
+- Mesa version: Mesa 18.1.0-rc4
 
 Run the following command to share display to docker.
 ```sh
@@ -25,10 +26,9 @@ $ xhost+
 ```
 
 ## Docker
-- Mesa version: Mesa 18.1.0-rc4
 - OS: Ubuntu 16.04.5
 - AMD Vega Driver: amdgpu-pro-18.30-633530 [shared the VM's]
-- Mesa: mesa-18.2.2
+- Mesa version: mesa-18.2.2
 - AMD GPU: Advanced Micro Devices, Inc. [AMD/ATI] Device [1002:694c]
 - OpenGL renderer string: AMD VEGAM (DRM 3.27.0 AMD 18.30 , 4.19.0, LLVM 6.0.1)
 ```sh
@@ -81,7 +81,7 @@ OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
 ```
 
 ## CTS test cases
-### OpenGL CTS case install:
+### OpenGL CTS env setup:
 ```
 git clone https://github.com/KhronosGroup/VK-GL-CTS
 cd VK-GL-CTS
@@ -90,6 +90,12 @@ mkdir build && cd build
 cmake -DCMAKE_LIBRARY_PATH=/usr/local/lib/ -DCMAKE_INCLUDE_PATH=/usr/local/include ..
 make -j8
 ```
+###VK-GL-CTS wiki for run the test case:
+```
+- https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/openglcts/README.md
+- https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/README.md
+```
+
 ### Part of OpenGL CTS test result:
 ```
 Test case 'KHR-GL32.shaders30.declarations.declarations.redeclare_gl_FragColor'..
