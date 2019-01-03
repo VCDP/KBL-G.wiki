@@ -16,7 +16,9 @@ In Host:
 - AMD Vega Driver: amdgpu-pro-18.30-633530
 
 In VM run the following command to share display to docker.
+```sh
 $ xhost+
+```
 
 ## Docker
 - Mesa version: Mesa 18.1.0-rc4
@@ -27,7 +29,6 @@ $ xhost+
 - OpenGL renderer string: AMD VEGAM (DRM 3.27.0 AMD 18.30 , 4.19.0, LLVM 6.0.1)
 ```sh
 
-In Docker:
 $ ll /dev/dri/
 crw-rw----  1 root video 226,   0 Dec 28 22:15 card0
 crw-rw----  1 root video 226, 128 Dec 28 22:15 renderD128
