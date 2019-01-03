@@ -20,11 +20,11 @@ This document describes the best known configuration about enabling AMD GPU pass
 - OS: Ubuntu 16.04.4 LTS
 - Kernel: 4.19.0
 - AMD GPU Driver: amdgpu-pro-18.30-633530
-- Mesa: Mesa 18.1.0-rc4
+- Mesa: 18.1.0-rc4
 
 ## Docker
 - OS: Ubuntu 16.04.5
-- Mesa version: mesa-18.2.2
+- Mesa: 18.2.2
 - OpenGL renderer string: AMD VEGAM (DRM 3.27.0 AMD 18.30 , 4.19.0, LLVM 6.0.1)
 ```sh
 
