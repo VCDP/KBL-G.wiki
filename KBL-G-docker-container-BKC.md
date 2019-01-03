@@ -7,7 +7,11 @@
 - Kernel version: 4.19.0
 - QEMU emulator version 2.11.1(Debian 1:2.11+dfsg-1ubuntu7.9)
 
-In Host:
+Add the following command to pass through AMD PCI to VM:
+```sh
+-vga none \
+-device vfio-pci,host=01:00.0,id=hostdev0,bus=pci.0,addr=0x06,x-vga=on \
+```
 
 ## VM
 - OS version: Ubuntu 16.04.4 LTS
@@ -15,7 +19,7 @@ In Host:
 - Kernel version: 4.19.0
 - AMD Vega Driver: amdgpu-pro-18.30-633530
 
-In VM run the following command to share display to docker.
+Run the following command to share display to docker.
 ```sh
 $ xhost+
 ```
