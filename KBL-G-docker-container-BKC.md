@@ -1,23 +1,35 @@
 # Configuration
 ## HOST
 - CPU: Intel Corporation Xeon E3-1200 v6/7th Gen Core Processor Host Bridge/DRAM Registers [8086:5910]
-- AMD GPU: Advanced Micro Devices, Inc. [AMD/ATI] Vega [Radeon RX Vega M] [1002:694c]
 - Intel GPU:  Intel Corporation Device [8086:591b]
 - OS version: Ubuntu 18.04.1 LTS
 - Kernel version: 4.19.0
 - QEMU emulator version 2.11.1(Debian 1:2.11+dfsg-1ubuntu7.9)
 
+In Host:
+```sh
+$ 
+
 ## VM
 - OS version: Ubuntu 16.04.4 LTS
+- AMD GPU: Advanced Micro Devices, Inc. [AMD/ATI] Vega [Radeon RX Vega M] [1002:694c]
 - Kernel version: 4.19.0
+- AMD Vega Driver: amdgpu-pro-18.30-633530
+
+In VM:
+```sh
+$ xhost+
 
 ## Docker
 - Mesa version: Mesa 18.1.0-rc4
 - OS: Ubuntu 16.04.5
-- AMD Vega Driver: amdgpu-pro-18.40-676022
+- AMD Vega Driver: amdgpu-pro-18.30-633530 [shared the VM's]
+- Mesa:
 - AMD GPU: Advanced Micro Devices, Inc. [AMD/ATI] Device [1002:694c]
 - OpenGL renderer string: AMD VEGAM (DRM 3.27.0 AMD 18.30 , 4.19.0, LLVM 6.0.1)
 ```sh
+
+In Docker:
 $ ll /dev/dri/
 crw-rw----  1 root video 226,   0 Dec 28 22:15 card0
 crw-rw----  1 root video 226, 128 Dec 28 22:15 renderD128
