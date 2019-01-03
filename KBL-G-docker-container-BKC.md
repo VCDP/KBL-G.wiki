@@ -81,6 +81,15 @@ OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
 ```
 
 ## CTS test cases
+### OpenGL CTS case install:
+```
+git clone https://github.com/KhronosGroup/VK-GL-CTS
+cd VK-GL-CTS
+python external/fetch_sources.py
+mkdir build && cd build
+cmake -DCMAKE_LIBRARY_PATH=/usr/local/lib/ -DCMAKE_INCLUDE_PATH=/usr/local/include ..
+make -j8
+```
 ### Part of OpenGL CTS test result:
 ```
 Test case 'KHR-GL32.shaders30.declarations.declarations.redeclare_gl_FragColor'..
