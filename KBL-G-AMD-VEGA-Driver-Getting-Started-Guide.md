@@ -40,8 +40,8 @@ sudo cp linux-firmware/i915/*.bin  /lib/firmware/i915/
 wget https://mirrors.edge.kernel.org/pub/linux/kernel/v4.x/linux-4.19.tar.gz
 tar xvzf linux-4.19.tar.gz
 cd linux-4.19
-wget https://github.com/VCDP/linux-kmd/commit/233e5707eef0e9539e491790204c4989d06cb4bc.patch 
-patch -p1 < 233e5707eef0e9539e491790204c4989d06cb4bc.patch
+wget https://github.com/VCDP/linux-kmd/commit/d5cc059043749162c76285ea2c608da57bed8094.patch
+patch -p1 < d5cc059043749162c76285ea2c608da57bed8094.patch
 make olddefconfig
 make –j8
 sudo make modules_install
