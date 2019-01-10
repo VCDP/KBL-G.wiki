@@ -68,12 +68,14 @@ sudo apt-get install -y vulkan-utils
 - vulkan-utils contains tools (vulkaninfo vulkan-smoketest) for Vulkan
 
 ### 3.2 Install AMD GPU driver package
-Download AMD 18.40 GPU driver for ubuntu 18.04 from https://drivers.amd.com/drivers/linux/amdgpu-pro-18.40-676022-ubuntu-18.04.tar.xz. Then install it and reboot.
+Download AMD 18.40 GPU driver for ubuntu 18.04 from AMD webpage: 
+https://www.amd.com/en/support/previous-drivers/graphics/radeon-rx-vega-series/radeon-rx-vega-series/radeon-rx-vega-56
+Select 18.40 driver for Ubuntu 18.04.1. Then install it and reboot.
 
 ```sh
-xz-d amdgpu-pro-18.40-676022-ubuntu-18.04.tar.xz
-tar xvf amdgpu-pro-18.40-676022-ubuntu-18.04.tar
-cd amdgpu-pro-18.40-676022-ubuntu-18.04
+xz-d amdgpu-pro-18.40-697810-ubuntu-18.04.tar.xz
+tar xvf amdgpu-pro-18.40-697810-ubuntu-18.04.tar
+cd amdgpu-pro-18.40-697810-ubuntu-18.04
 sudo ./amdgpu-install
 sudo reboot
 ```
