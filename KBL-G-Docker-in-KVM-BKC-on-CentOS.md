@@ -29,6 +29,18 @@ crw-rw----+ 1 root video 226,   0 Jan 17 02:52 card0
 crw-rw----+ 1 root video 226, 128 Jan 17 02:52 renderD128
 ```
 
+## Docker
+
+* OS: CentOS Linux release 7.4.1708 (Core)
+* Mesa: 18.2.2
+* OpenGL renderer string: AMD VEGAM (DRM 3.27.0 AMD 18.30 , 4.19.0, LLVM 6.0.1)
+
+```
+# ll /dev/dri/
+total 0
+crw-rw----. 1 root video 226,   0 Jan 17 09:26 card0
+crw-rw----. 1 root video 226, 128 Jan 17 09:26 renderD128
+```
 ### Install amdgpu-pro-18.40-676022-rhel in Docker:
 
 Note: need to install follow package and then install driver
@@ -68,18 +80,6 @@ cd amdgpu-pro-18.40-676022-rhel
 ./amdgpu-install
 ```
 
-## Docker
-
-* OS: CentOS Linux release 7.4.1708 (Core)
-* Mesa: 18.2.2
-* OpenGL renderer string: AMD VEGAM (DRM 3.27.0 AMD 18.30 , 4.19.0, LLVM 6.0.1)
-
-```
-# ll /dev/dri/
-total 0
-crw-rw----. 1 root video 226,   0 Jan 17 09:26 card0
-crw-rw----. 1 root video 226, 128 Jan 17 09:26 renderD128
-```
 ### Install mesa in Docker:
 
 ```
