@@ -29,6 +29,45 @@ crw-rw----+ 1 root video 226,   0 Jan 17 02:52 card0
 crw-rw----+ 1 root video 226, 128 Jan 17 02:52 renderD128
 ```
 
+### Install amdgpu-pro-18.40-676022-rhel in Docker:
+
+Note: need to install follow package and then install driver
+
+```
+rpm -i ./Packages/libXdmcp-1.1.2-6.el7.x86_64.rpm
+rpm -i ./Packages/libfontenc-1.1.3-3.el7.x86_64.rpm
+rpm -i ./Packages/freetype-2.4.11-15.el7.x86_64.rpm
+rpm -i ./Packages/zlib-devel-1.2.7-17.el7.x86_64.rpm
+rpm -i ./Packages/freetype-devel-2.4.11-15.el7.x86_64.rpm
+rpm -i ./Packages/libXfont2-2.0.1-2.el7.x86_64.rpm
+rpm -i ./Packages/pixman-0.34.0-1.el7.x86_64.rpm
+rpm -i ./Packages/libXau-1.0.8-2.1.el7.x86_64.rpm
+rpm -i ./Packages/libxcb-1.12-1.el7.x86_64.rpm
+rpm -i ./Packages/libX11-common-1.6.5-1.el7.noarch.rpm
+rpm -i ./Packages/libX11-1.6.5-1.el7.x86_64.rpm
+rpm -i ./Packages/libxkbfile-1.0.9-3.el7.x86_64.rpm
+rpm -i ./Packages/xorg-x11-xkb-utils-7.7-12.el7.x86_64.rpm
+rpm -i ./Packages/xkeyboard-config-2.20-1.el7.noarch.rpm
+rpm -i ./Packages/xorg-x11-server-common-1.19.3-11.el7.x86_64.rpm
+rpm -i ./Packages/libepoxy-1.3.1-1.el7.x86_64.rpm
+rpm -i ./Packages/libepoxy-devel-1.3.1-1.el7.x86_64.rpm
+rpm -i ./Packages/mesa-libglapi-17.0.1-6.20170307.el7.x86_64.rpm
+rpm -i ./Packages/hwdata-0.252-8.6.el7.x86_64.rpm
+rpm -i ./Packages/libpciaccess-0.13.4-3.el7_3.x86_64.rpm
+rpm -i ./Packages/libdrm-2.4.74-1.el7.x86_64.rpm
+rpm -i ./Packages/mesa-libgbm-17.0.1-6.20170307.el7.x86_64.rpm
+rpm -i ./Packages/libxshmfence-1.2-1.el7.x86_64.rpm
+rpm -i ./Packages/libXext-1.3.3-3.el7.x86_64.rpm
+rpm -i ./Packages/libXxf86vm-1.1.4-1.el7.x86_64.rpm
+rpm -i ./Packages/libXfixes-5.0.3-1.el7.x86_64.rpm
+rpm -i ./Packages/libXdamage-1.1.4-4.1.el7.x86_64.rpm
+rpm -i ./Packages/mesa-libGL-17.0.1-6.20170307.el7.x86_64.rpm
+rpm -i ./Packages/xorg-x11-server-Xorg-1.19.3-11.el7.x86_64.rpm
+rpm -i ./Packages/glx-utils-8.2.0-3.el7.x86_64.rpm
+cd amdgpu-pro-18.40-676022-rhel
+./amdgpu-install
+```
+
 ## Docker
 
 * OS: CentOS Linux release 7.4.1708 (Core)
