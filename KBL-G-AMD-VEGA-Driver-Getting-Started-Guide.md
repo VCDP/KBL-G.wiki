@@ -98,6 +98,14 @@ OpenGL renderer string: AMD VEGAM (DRM 3.27.0, 4.19.0, LLVM 6.0.1)
     GL_NV_blend_square, GL_NV_conditional_render, GL_NV_depth_clamp,
     GL_OES_element_index_uint, GL_OES_fbo_render_mipmap, 
 ```
+Note: if need to switch back to Intel GPU, please follow below step to unset environment variable DISPLAY
+```
+unset DISPLAY
+```
+```
+vainfo
+```
+Set environment variable DISPLAY to ":0.0"  through "export DISPLAY=:0.0" to switch back to AMD GPU.
 
 ## 4 Compile and install mesa libs
 ### 4.1 Compile Mesa 18.2.2
