@@ -101,8 +101,6 @@ OpenGL renderer string: AMD VEGAM (DRM 3.27.0, 4.19.0, LLVM 6.0.1)
 Note: if need to switch back to Intel GPU, please follow below step to unset environment variable DISPLAY
 ```
 unset DISPLAY
-```
-```
 vainfo
 ```
 Set environment variable DISPLAY to ":0.0"  through "export DISPLAY=:0.0" to switch back to AMD GPU.
