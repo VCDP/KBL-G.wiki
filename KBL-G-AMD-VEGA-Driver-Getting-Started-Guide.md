@@ -1,8 +1,8 @@
 # KBL-G AMD VEGA Driver Getting Started Guide
 
-This document covers installation of AMD driver and sample usage to run Graphics test on KBL-G platform.
+This document covers installation of AMD driver on KBL-G platform.
 
-The test is verified with Ubuntu 18.04 on KBL-G.
+It is verified with Ubuntu 18.04 on NUC8i7HVK with Intel(R) Core(TM) i7-8809G CPU @ 3.10GHz.
 
 ## 1 Install prerequisite libraries
 
@@ -24,7 +24,7 @@ libxshmfence-dev libxrandr-dev libexpat1-dev python-mako llvm-6.0-dev
 
 ## 2 Install Linux kernel-4.19
 
-**Note**: If you already have Linux kernel-4.19 installed on you PC, just skip this step. Before starting the installation of Ubuntu 18.04 on KBL-G, you need set BIOS option "Intel" (Advanced→Performance→Graphic) to "disabled". Otherwise, there will be no display output after the OS installation is completed.
+**Note**: If you already have Linux kernel-4.19 installed on you PC, just skip this step. Before starting the installation of Ubuntu 18.04, you need to set BIOS option "Intel" (Advanced→Performance→Graphic) as "disabled". Otherwise, there will be no display output after the OS installation is completed.
 
 ### 2.1 Download i915 and amdgpu firmwares
 
@@ -49,9 +49,9 @@ sudo make install
 sudo reboot
 ```
 
-Reboot and switch to the 4-19 kernel. Then run 'uname -r' to check whether the correct kernel was selected.
+Reboot and switch to the 4.19 kernel. Then run 'uname -r' to check whether the correct kernel was selected.
 
-**Note**: After switching to new Kernel, switch back the BIOS option Intel  (Advanced→Performance→Graphic) to "enabled".
+**Note**: After switching to new kernel, switch back the BIOS option Intel (Advanced→Performance→Graphic) to "enabled".
 
 
 ## 3 Install AMD GPU driver
@@ -68,9 +68,9 @@ sudo apt-get install -y vulkan-utils
 - vulkan-utils contains tools (vulkaninfo vulkan-smoketest) for Vulkan
 
 ### 3.2 Install AMD GPU driver package
-Download AMD 18.40 GPU driver for ubuntu 18.04 from AMD webpage: 
+Download AMD 18.40 GPU driver for Ubuntu 18.04 from AMD web page: 
 https://www.amd.com/en/support/previous-drivers/graphics/radeon-rx-vega-series/radeon-rx-vega-series/radeon-rx-vega-56
-Select 18.40 driver for Ubuntu 18.04.1. Then install it and reboot.
+Select 18.40 driver for Ubuntu 18.04.x. Then install it and reboot.
 
 ```sh
 xz-d amdgpu-pro-18.40-697810-ubuntu-18.04.tar.xz
@@ -80,7 +80,7 @@ sudo ./amdgpu-install
 sudo reboot
 ```
 
-### 3.3 Check AMDGPU render
+### 3.3 Check AMD GPU render
 After boot up, run 'glxinfo | grep rendercheck' to check whether OpenGL hardware rendering is working.
 
 ```
@@ -98,7 +98,7 @@ OpenGL renderer string: AMD VEGAM (DRM 3.27.0, 4.19.0, LLVM 6.0.1)
     GL_NV_blend_square, GL_NV_conditional_render, GL_NV_depth_clamp,
     GL_OES_element_index_uint, GL_OES_fbo_render_mipmap, 
 ```
-Note: if need to switch back to Intel GPU, please follow below step to unset environment variable DISPLAY
+Note: if need to switch back to Intel GPU, please follow below steps to unset environment variable DISPLAY
 ```
 unset DISPLAY
 vainfo
@@ -123,11 +123,11 @@ The mesa libs will be installed to /usr/local/lib by default.
 ### 4.2 Export environment variables
 Export environment variables to link to mesa OpenGL and Vulkan libs. AMD GPU driver package also contains OpenGL and Vulkan libs, which were installed to /opt/amdgpu/lib/x86_64-linux-gnu/.
 
-Set below environment variables to ensure mesa libs will be linked and loaded.
+Set below environment variables to ensure mesa libs are linked and loaded.
 
-(You may add these commands to "~/.bashrc" so that you needn't run them for each login with  terminal.)
+(You may add these commands to "~/.bashrc" so that you needn't run them for each login with terminal.)
 
-Ensure you set the correct path to mesa vulkan lib which was listed in the ICD .json file.
+Ensure you set the correct path to mesa vulkan lib which are listed in the ICD ".json" file.
 ```sh
 export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
 export LIBRARY_PATH=/usr/local/lib:$LIBRARY_PATH
@@ -135,7 +135,7 @@ export VK_ICD_FILENAMES=/usr/local/share/vulkan/icd.d/radeon_icd.x86_64.json
 ```
 
 ### 4.3 Sanity check for OpenGL and Vulkan
-As OpenGL lib from AMD GPU driver package was installed to /opt/amdgpu/lib/x86_64-linux-gnu/, you need confirm OpenGL lib from mesa 18.2.2 were loaded through 'glxinfo| grep version'.
+As OpenGL lib from AMD GPU driver package was installed to /opt/amdgpu/lib/x86_64-linux-gnu/, you need to confirm OpenGL lib from mesa 18.2.2 were loaded through 'glxinfo| grep version'.
 ```sh
 export DISPLAY=:0.0
 glxinfo | grep version
@@ -157,4 +157,4 @@ OpenGL ES profile version string: OpenGL ES 3.2 Mesa 18.2.2
 OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20 
 ```
 
-After that, you may run 'glxgears' and 'vulkan-smoketest' to check both OpenGL and Vulkan can work on your platform.
+After that, run 'glxgears' and 'vulkan-smoketest' to check both OpenGL and Vulkan can work on your platform.
