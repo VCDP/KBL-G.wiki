@@ -63,7 +63,7 @@ sudo apt-get install -y mesa-utils-extra
 sudo apt-get install -y vulkan-utils
 ```
 
-- mesa-utils contents tool (glxinfo, glxgears, glxdemo, glxheads) for OpenGL
+- mesa-utils contains tool (glxinfo, glxgears, glxdemo, glxheads) for OpenGL
 - mesa-utils-extra contains tool (es2_info, es2gears) for OpenGL ES
 - vulkan-utils contains tools (vulkaninfo vulkan-smoketest) for Vulkan
 
@@ -73,7 +73,7 @@ https://www.amd.com/en/support/previous-drivers/graphics/radeon-rx-vega-series/r
 Select 18.40 driver for Ubuntu 18.04.x. Then install it and reboot.
 
 ```sh
-xz-d amdgpu-pro-18.40-697810-ubuntu-18.04.tar.xz
+xz -d amdgpu-pro-18.40-697810-ubuntu-18.04.tar.xz
 tar xvf amdgpu-pro-18.40-697810-ubuntu-18.04.tar
 cd amdgpu-pro-18.40-697810-ubuntu-18.04
 sudo ./amdgpu-install
@@ -81,7 +81,7 @@ sudo reboot
 ```
 
 ### 3.3 Check AMD GPU render
-After boot up, run 'glxinfo | grep rendercheck' to check whether OpenGL hardware rendering is working.
+After boot up, run 'glxinfo | grep render' to check whether OpenGL hardware rendering is working.
 
 ```
 glxinfo | grep render
