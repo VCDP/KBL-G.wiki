@@ -11,7 +11,7 @@ It is verified with Ubuntu 18.04 on NUC8i7HVK with Intel(R) Core(TM) i7-8809G CP
 The prerequisite libraries for Linux kernel compiling:
 ```sh
 sudo apt-get install -y gcc cmake autoconf automake libtool libdrm-dev git libx11-dev \
-libpciaccess-dev libxext-dev libxfixes-dev libpciaccess-dev bison flex expat patch \
+libpciaccess-dev libxext-dev libxfixes-dev bison flex expat patch \
 rpm libudev-dev libpng-dev expect libssl-dev elfutils bc libelf-dev
 ```
 
