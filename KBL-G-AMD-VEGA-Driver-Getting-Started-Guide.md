@@ -163,7 +163,7 @@ OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
 After that, run 'glxgears' and 'vulkan-smoketest' to check both OpenGL and Vulkan can work on your platform.
 
 Here's the snapshot for 'glxgears' test result:
-![timg](https://github.com/VCDP/KBL-G/blob/master/KBL-G-Graphics-Snapshot/glxgear-snapshot.jpg)
+![timg](https://raw.githubusercontent.com/VCDP/KBL-G/master/KBL-G-Graphics-Snapshot/glxgear-snapshot.jpg)
 
 Here's the snapshot for 'vulkan-smoketest' test result:
-![timg](https://github.com/VCDP/KBL-G/blob/master/KBL-G-Graphics-Snapshot/vulkan-smoketest-snapshot.jpg)
+![timg](https://raw.githubusercontent.com/VCDP/KBL-G/master/KBL-G-Graphics-Snapshot/vulkan-smoketest-snapshot.jpg)
