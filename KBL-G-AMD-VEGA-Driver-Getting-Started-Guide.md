@@ -36,6 +36,9 @@ sudo cp linux-firmware/i915/*.bin  /lib/firmware/i915/
 ```
 
 ### 2.2 Download and compile kernel
+The patch is only for media driver performance improvement, if you missed this patch, the function shouldn’t any impact, but the performance will be a little drop in some cases. 
+Besides Ubuntu, the patch can be applied to any other OS like Centos.
+
 ```sh
 wget https://mirrors.edge.kernel.org/pub/linux/kernel/v4.x/linux-4.19.tar.gz
 tar xvzf linux-4.19.tar.gz
